@@ -30,6 +30,7 @@ The binding has no UI for PIN entry yet. Until one exists, enter PINs manually i
 
 1. Ensure your current OH install is 5.3.0 or higher.  If not, it is suggested that you upgrade before proceeding.  You are welcome to test with older openhab versions, but I won't be making fixes for anything prior to 5.3.0
 1. Uninstall your old zwave binding.  The procedure to do this varies according to which it was installed.  Doing this will not erase your exsiting zwave things as those are stored on the zwave stick itself.
+1. After uninstalling the old zwave jar, clean the contents of the cache and tmp directories  `userdata/cache/*` and `userdata/tmp/*`
 2. Download the latest .jar from [releases](releases/)
 
 3. Copy the jar into your openHAB addons directory
